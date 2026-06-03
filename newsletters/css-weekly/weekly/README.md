@@ -2,6 +2,7 @@
 
 Generated Markdown archive from CSS Weekly issue pages.
 
+- [2026-04-23 - Issue #639](2026-04-23.md) - Learn how to use lazy loading without hurting web performance, a small interactive cover component, how you can have fun with leaked Claude Code’s source code, and more.
 - [2026-03-24 - Issue #638](2026-03-24.md) - Learn how corner-shape property works, what’s possible with customizable select, how to create a folding corner effect with CSS, and more.
 - [2026-03-05 - Issue #637](2026-03-05.md) - Learn how to use border-shape to define custom border shapes for elements, how to style lists, how to improve your typography using text-indent keywords, and more.
 - [2026-02-19 - Issue #636](2026-02-19.md) - Learn what Interop 2026 entails, how to avoid common CSS mistakes, how to use Touch ID for SUDO, how to build flexible typographic scales, and more.
