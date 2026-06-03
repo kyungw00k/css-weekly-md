@@ -56,11 +56,11 @@ jobs:
               )
               with urlopen(request, timeout=30) as response:
                   status = response.status
-                  prefix = response.read(262144)
+                  body = response.read()
 
               if status >= 400:
                   raise SystemExit(f"{url} returned HTTP {status}")
-              if not all(marker in prefix for marker in expected_markers):
+              if not all(marker in body for marker in expected_markers):
                   raise SystemExit(f"{url} did not look like the expected CSS Weekly source")
               print(f"{url} reachable with HTTP {status}")
           PY
